@@ -58,6 +58,10 @@ WiFi CSI sensing methods have enabled many applications, which can be divided in
 * **Hybrid methods** derive the strengths from learning-based and modeling-based methods.
 
 ## Surveys
+* [Machine Learning Techniques for Wi-Fi CSI-Based Recognition and Sensing: A Comprehensive Review](https://doi.org/10.1109/JIOT.2026.3657341) IEEE Internet of Things Journal (2026)
+* [An Overview on IEEE 802.11bf: WLAN Sensing](https://doi.org/10.1109/COMST.2024.3408899) IEEE Communications Surveys & Tutorials (2025)
+* [Wireless sensing applications with Wi-Fi Channel State Information, preprocessing techniques, and detection algorithms: A survey](https://doi.org/10.1016/j.comcom.2024.06.011) Computer Communications (2024)
+* [WiFi-Based Human Sensing With Deep Learning: Recent Advances, Challenges, and Opportunities](https://doi.org/10.1109/OJCOMS.2024.3411529) IEEE Open Journal of the Communications Society (2024)
 * [Toward Integrated Sensing and Communications in IEEE 802.11bf Wi-Fi Networks](https://ieeexplore.ieee.org/document/10192291) | [[Github](https://github.com/francescamen/SHARPax)] IEEE Communications Magazine (2023)
 * [WiFi Sensing with Channel State Information: A Survey](https://www.cs.wm.edu/~yma/files/WiFiSensing_YongsenMa_authorversion.pdf) ACM Computing Surveys (2019)
 * [Device-Free WiFi Human Sensing: From Pattern-Based to Model-Based Approaches](https://ieeexplore.ieee.org/abstract/document/8067692) IEEE Communications Magazine (2017)
@@ -74,11 +78,18 @@ WiFi CSI sensing methods have enabled many applications, which can be divided in
 * [FreeDetector: Device-Free Occupancy Detection with Commodity WiFi](https://ieeexplore.ieee.org/abstract/document/8011040) IEEE International Conference on Sensing, Communication and Networking (SECON Workshops) (2017)
 
 ### Human Activity Recognition
+* [FuseFi: Combining Irregularly Sampled CSI From Diverse Communication Packets and Frequency Bands for Wi-Fi Sensing](https://doi.org/10.1109/JIOT.2026.3731514) | [[Github]](https://github.com/nesl/FuseFi) IEEE Internet of Things Journal (2026)
+* [Light but Sharp: SlimSTAD for Real-Time Action Detection from Sensor Data](https://doi.org/10.1609/aaai.v40i1.36975) | [[Github]](https://github.com/windofshadow/SlimSTAD) AAAI Conference on Artificial Intelligence (2026)
+* [SEGALL: A Unified Active Learning Framework for Wireless Sensing Data Segmentation](https://doi.org/10.1145/3749492) Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (2025)
+* [WiFi CSI Based Temporal Activity Detection via Dual Pyramid Network](https://doi.org/10.1609/aaai.v39i1.32035) | [[Github]](https://github.com/AVC2-UESTC/WiFiTAD) AAAI Conference on Artificial Intelligence (2025)
 * [Vision Transformers for Human Activity Recognition Using WiFi Channel State Information](https://ieeexplore.ieee.org/document/10477406) IEEE Internet of Things Journal (2024)
 * [Exposing Data Leakage in Wi-Fi CSI-Based Human Action Recognition: A Critical Analysis](https://www.mdpi.com/2411-5134/9/4/90) Inventions (2024)
 * [Critical Analysis of Data Leakage in WiFi CSI-Based Human Action Recognition Using CNNs](https://www.mdpi.com/1424-8220/24/10/3159) Sensors (2024)
+* [MuSense: Multiperson Continuous Activity Sensing Using Commodity Wi-Fi](https://doi.org/10.1109/JIOT.2023.3345376) IEEE Internet of Things Journal (2024)
 * [SHARP: Environment and Person Independent Activity Recognition with Commodity IEEE 802.11 Access Points](https://ieeexplore.ieee.org/document/9804861) | [[Github](https://github.com/francescamen/SHARP)] IEEE Transactions on Mobile Computing (2023)
 * [SiMWiSense: Simultaneous Multi-Subject Activity Classification Through Wi-Fi Signals](https://ieeexplore.ieee.org/document/10195411) (2023) | [[Github](https://github.com/kfoysalhaque/SiMWiSense)] IEEE 24th International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)
+* [LightSeg: An Online and Low-Latency Activity Segmentation Method for Wi-Fi Sensing](https://doi.org/10.1007/978-3-031-34776-4_13) MobiQuitous 2022, Springer proceedings (2023)
+* [Wi-Monitor: Daily Activity Monitoring Using Commodity Wi-Fi](https://doi.org/10.1109/JIOT.2022.3210378) | [[Github]](https://github.com/zs-zhoushuang/Wi-Monitor) IEEE Internet of Things Journal (2023)
 * [CSI-based location-independent Human Activity Recognition with parallel convolutional networks](https://www.sciencedirect.com/science/article/pii/S0140366422004157) Computer Communications (2023)
 * [CSI-Based Location-Independent Human Activity Recognition Using Feature Fusion](https://ieeexplore.ieee.org/document/9926206) IEEE Transactions on Instrumentation and Measurement (2022)
 * [Wi-Fi-Based Location-Independent Human Activity Recognition with Attention Mechanism Enhanced Method](https://www.mdpi.com/2079-9292/11/4/642/pdf) Electronics (2022)
@@ -193,6 +204,7 @@ WiFi CSI sensing methods have enabled many applications, which can be divided in
 * [An Experimental Study of CSI Management to Preserve Location Privacy](https://dl.acm.org/doi/10.1145/3411276.3412187) | [[Github]](https://github.com/seemoo-lab/csicloak) ACM International Workshop on Wireless Network Testbeds, Experimental evaluation & Characterization (WiNTECH) (2020)
 
 ### Cross-Environment WiFi Sensing
+* [Wi-CBR: Salient-aware Adaptive WiFi Sensing for Cross-domain Behavior Recognition](https://doi.org/10.1609/aaai.v40i2.37131) | [[Github]](https://github.com/zrbwsw/Wi-CBR) AAAI Conference on Artificial Intelligence (2026)
 * [Privacy-Preserving Cross-Environment Human Activity Recognition](https://ieeexplore.ieee.org/abstract/document/9626548) IEEE Transactions on Cybernetics (2021)
 * [Consensus Adversarial Domain Adaptation](https://ojs.aaai.org/index.php/AAAI/article/download/4552/4430) AAAI-19 (2019)
 * [CrossSense: Towards Cross-Site and Large-Scale WiFi Sensing](https://dl.acm.org/doi/10.1145/3241539.3241570) Annual International Conference on Mobile Computing and Networking (MOBICOM) (2018)
@@ -220,6 +232,13 @@ WiFi CSI sensing methods have enabled many applications, which can be divided in
 * [[Software Defined Radio (SDR)]](https://www.ettus.com/) platforms, such as [Universal Software Radio Peripheral (USRP)](https://www.ettus.com/) and [Wireless Open Access Research Platform (WARP)](https://warpproject.org/trac), provide CSI measurements at 2.4GHz, 5GHz, and 60GHz.
 
 # Datasets
+* [[CommCSI-HAR]](https://drive.google.com/file/d/12FDX-xDOb5Vu5uR0K5O1_lY2NnmGyAfS/view) Irregularly sampled CSI from 2.4 and 5 GHz communication traffic, recorded for six activities by eight participants. [Code](https://github.com/nesl/FuseFi)
+* [[CSI-Bench]](https://www.kaggle.com/datasets/guozhenjennzhu/csi-bench) Continuous CSI recordings from 26 indoor environments for multiple sensing tasks. [Benchmark code](https://github.com/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark)
+* [[WiMANS]](https://www.kaggle.com/datasets/shuokanghuang/wimans) Dual-band CSI and synchronized video of up to five people, with identity, location and activity labels for each person. [Code](https://github.com/huangshk/WiMANS)
+* [[WiAR-UIT]](https://link.uit.edu.vn/WiAR-UIT) 1,850 CSI samples captured with USRP radios, covering four hand gestures and a no-motion class.
+* [[SHARP]](https://researchdata.cab.unipd.it/624/) Channel frequency responses collected with Nexmon CSI on an 80 MHz Wi-Fi link, covering seven activities and an empty room.
+* [[DeepSeg]](https://github.com/ChunjingXiao/DeepSeg#dataset) Raw CSI, amplitude traces and manual segment labels for ten activities performed by five volunteers.
+* [[MultiEnv (LOS/NLOS)]](https://data.mendeley.com/datasets/v38wjmz6f6/1) CSI and RSSI from 30 participants across two line-of-sight settings and one non-line-of-sight setting.
 * [[MM-Fi]](https://github.com/ybhbingo/MMFi_dataset) The MM-Fi dataset is a large-scale multimodal dataset including CSI, RGB-D, LiDAR, mmwave Radar. It consists of 40 human subjects across 4 different scenarios, with over 20 categories of actions.
 * [[NTU-Fi]](https://github.com/xyanchen/WiFi-CSI-Sensing-Benchmark) The NTU-Fi dataset is the only CSI dataset with 114 subcarriers per pair of antennas, collected using Atheros CSI tool. It consists of 6 human activities and 14 human gait patterns.
 * [[WiFi-80MHz]](https://ieeexplore.ieee.org/abstract/document/10144501/) The data is collected by two Netgear X4S AC2600
@@ -234,11 +253,20 @@ IEEE 802.11ac routers with 256 subcarriers (practically 242 available). It inclu
 # Libraries & Codes
 
 ## Libraries
+* [[csiphon]](https://github.com/nzqo/csiphon) Python library for filtering CSI, extracting Doppler features and applying PCA to recordings and live streams.
 * [[SenseFi]](https://github.com/xyanchen/WiFi-CSI-Sensing-Benchmark) Deep learning libraries for WiFi CSI sensing  (PyTorch) (Model Zoo)
 
 ## Github Repositories
 ### From Papers
+* [FuseFi: Combining Irregularly Sampled CSI From Diverse Communication Packets and Frequency Bands for Wi-Fi Sensing](https://doi.org/10.1109/JIOT.2026.3731514) | [[Github]](https://github.com/nesl/FuseFi) (Python) (2026)
+* [Wi-CBR: Salient-aware Adaptive WiFi Sensing for Cross-domain Behavior Recognition](https://doi.org/10.1609/aaai.v40i2.37131) | [[Github]](https://github.com/zrbwsw/Wi-CBR) (Python) (2026)
+* [Light but Sharp: SlimSTAD for Real-Time Action Detection from Sensor Data](https://doi.org/10.1609/aaai.v40i1.36975) | [[Github]](https://github.com/windofshadow/SlimSTAD) (Python) (2026)
+* [CSI-Bench: A Large-Scale In-the-Wild Dataset for Multi-task WiFi Sensing](https://papers.neurips.cc/paper_files/paper/2025/hash/f7c68372b3d39e8d7a093eb2edaaad87-Abstract-Datasets_and_Benchmarks_Track.html) | [[Github]](https://github.com/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark) (Python) (2025)
+* [WiFi CSI Based Temporal Activity Detection via Dual Pyramid Network](https://doi.org/10.1609/aaai.v39i1.32035) | [[Github]](https://github.com/AVC2-UESTC/WiFiTAD) (Python) (2025)
+* [WiMANS: A Benchmark Dataset for WiFi-Based Multi-user Activity Sensing](https://doi.org/10.1007/978-3-031-72946-1_5) | [[Github]](https://github.com/huangshk/WiMANS) (Python) (2024)
 * [MM-Fi: Multi-Modal Non-Intrusive 4D Human Dataset for Versatile Wireless Sensing](https://arxiv.org/abs/2305.10345) | [[Github]](https://github.com/ybhbingo/MMFi_dataset) (Python) (2023)
+* [SHARP: Environment and Person Independent Activity Recognition with Commodity IEEE 802.11 Access Points](https://ieeexplore.ieee.org/document/9804861) | [[Github]](https://github.com/francescamen/SHARP) (Python) (2023)
+* [Wi-Monitor: Daily Activity Monitoring Using Commodity Wi-Fi](https://doi.org/10.1109/JIOT.2022.3210378) | [[Github]](https://github.com/zs-zhoushuang/Wi-Monitor) (Python) (2023)
 * [EfficientFi: Towards Large-Scale Lightweight WiFi Sensing via CSI Compression](https://ieeexplore.ieee.org/abstract/document/9667414) | [[Github]](https://github.com/Marsrocky/EfficientFi) (Python) (2022) 
 * [DeepSeg: Deep-Learning-Based Activity Segmentation Framework for Activity Recognition Using WiFi](https://ieeexplore.ieee.org/document/9235578) | [[Github]](https://github.com/ChunjingXiao/DeepSeg) (Python) (2021)
 * [Two-Stream Convolution Augmented Transformer for Human Activity Recognition](https://ojs.aaai.org/index.php/AAAI/article/view/16103) | [[Github](https://github.com/windofshadow/THAT)] (Python) (2021)
